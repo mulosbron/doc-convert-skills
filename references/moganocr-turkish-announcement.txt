@@ -1,0 +1,10 @@
+Türkçe için açık kaynaklı OCR modelimiz MoganOCR-TR yayında!    
+
+Türkçe LLM oluşturmak için çıktığımız bu yolda karşılaştığımız en büyük problemlerden biri pre-train verilerimizi çıkarırken büyük dil modellerinin maliyetlerinin fazla olması küçük OCR modellerin ise Türkçede yeteri kadar yetkin olmamasıydı. Biz de hem lokalde çalışabilecek kadar küçük hem de Türkçe OCR için çoğu büyük model kadar yetkin 2B parametreli MoganOCR-TR'yi geliştirdik.  
+
+Aynı zamanda ileride ülkemizde gelişecek OCR modellerini düzgün şekilde ölçebilmek ve Türkçedeki performanslarını görebilmek için TurkishOCR-Bench'i de yayınlıyoruz. Sonuçları Huggingface Space'imizden inceleyebilirsiniz.  
+
+Model Apache 2.0 lisansıyla Hugging Face'te. Denemenizi ve görüşlerinizi paylaşmanızı çok isteriz:  
+huggingface.co/moganai/MoganO…
+Benchmark ve bütün sonuçlar:  
+huggingface.co/spaces/moganai…
